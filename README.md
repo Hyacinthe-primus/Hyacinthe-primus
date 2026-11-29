@@ -1,11 +1,11 @@
 # Hyacinthe
 
-Independent software developer working across desktop applications, embedded systems and the web. I like building tools that solve a concrete problem, from file conversion to hardware access control.
+Independent software developer working across desktop applications, embedded systems and the web. I like building tools that solve a concrete problem, from file conversion to hardware access control and document processing.
 
 > The compiler is usually more optimistic than I am.
 
 <p align="center">
- <a href="mailto:hyacintheatho91@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:hyacintheatho91@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
   <a href="https://reddit.com/user/__Hyacinthe_"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
   <a href="https://ko-fi.com/hyacinthe_primus"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
@@ -14,7 +14,7 @@ Independent software developer working across desktop applications, embedded sys
 ## Projects
 
 - **File Converter Pro**: desktop application for converting files between many formats. Built with Python and PySide6, packaged with PyInstaller. [file-converter-pro.org](https://file-converter-pro.org)
-- **GateCore**: standalone ESP32-S3 access controller with a PN532 NFC reader and a 16x2 I2C LCD. It stores 70,000 users in a CRC-protected LittleFS database and enforces NTP-based expiry, with non-expiring admin badges and no host required. **gatecore-cli**, a cross-platform Rust tool, handles serial management, enrollment, bulk sync, renewal, Wi-Fi and timezone setup.
+- **GateCore**: standalone ESP32-S3 access controller with a PN532 NFC reader and a 16x2 I2C LCD. It stores 70,000 users in a CRC-protected LittleFS database and enforces NTP-based expiry, with no cloud dependency.
 - **scanlayer**: Python library that turns scans and photos into searchable PDFs or raw OCR output using Tesseract. Usable as a library or as a standalone CLI.
 
 ## Tech stack
@@ -24,6 +24,7 @@ Independent software developer working across desktop applications, embedded sys
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="24" alt="Python" />
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" height="24" alt="C" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="24" alt="C#" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="24" alt="C++" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" height="24" alt="Rust" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" height="24" alt="PHP" />
