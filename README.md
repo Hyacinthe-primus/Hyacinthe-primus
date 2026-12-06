@@ -64,4 +64,4 @@ Independent software developer working across desktop applications, embedded sys
 
 ---
 
-> The code compiler. That's enough for today.
+> The code compiler. That's enough for today..
