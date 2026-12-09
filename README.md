@@ -55,7 +55,7 @@ Independent software developer working across desktop applications, embedded sys
        src="https://github-stats-extended.vercel.app/api?username=Hyacinthe-primus&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&theme=github_dark" />
   <img height="180em" alt="Top languages"
        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hyacinthe-primus&layout=compact&hide_border=true&theme=github_dark" />
-</p>..
+</p>
 
 <p align="center">
   <img alt="GitHub streak"
