@@ -14,7 +14,7 @@ Independent software developer working across desktop applications, embedded sys
 ## Projects
 
 - **File Converter Pro**: desktop application for converting files between many formats. Built with Python and PySide6, packaged with PyInstaller. [file-converter-pro.org](https://file-converter-pro.org)
-- **GateCore**: standalone ESP32-S3 access controller with a PN532 NFC reader and a 16x2 I2C LCD. It stores 70,000 users in a CRC-protected LittleFS database and enforces NTP-based expiry, with no cloud dependency.
+- **GateCore**: standalone ESP32-S3 access controller with a PN532 NFC reader and a 320x240 TFT ST7789. It stores 70,000 users in a CRC-protected LittleFS database and enforces NTP-based expiry, with no cloud dependency.
 - **scanlayer**: Python library that turns scans and photos into searchable PDFs or raw OCR output using Tesseract. Usable as a library or as a standalone CLI.
 
 ## Tech stack
